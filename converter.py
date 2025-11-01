@@ -6,7 +6,7 @@ def enumerator(values: Iterable[str]) -> dict[str, int]:
     return {value: index for index, value in enumerate(values)}
 
 def columnsMapper(columnsStr: list[str], df: pd.DataFrame) -> dict[str, dict[str, int]]:
-    return 
+    return {col: enumerator(df[col].unique()) for col in columnsStr}
 
 def convertX(df: pd.DataFrame, mapper: dict[str, dict[str, int]]) -> pd.DataFrame:
     return 
