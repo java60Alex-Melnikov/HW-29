@@ -3,7 +3,7 @@ from typing import Iterable
 
 
 def enumerator(values: Iterable[str]) -> dict[str, int]:
-    return 
+    return {value: index for index, value in enumerate(values)}
 
 def columnsMapper(columnsStr: list[str], df: pd.DataFrame) -> dict[str, dict[str, int]]:
     return 
